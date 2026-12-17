@@ -421,7 +421,7 @@ export default function ProjectTemplate({ project }) {
           </h2>
           <p className="text-sm mb-6" style={{ color: colors.textBody }}>Let's talk.</p>
           <div className="flex flex-wrap justify-center gap-3">
-            <a href="mailto:hello@yemifatodu.online"
+            <a href="mailto:info@yemifatodu.online"
                className="px-5 py-2.5 rounded-lg text-sm font-bold transition"
                style={{ color: theme.accent, background: theme.primary }}>
               Email Me

@@ -17,7 +17,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { motion, useReducedMotion } from "framer-motion";
 import {
   Github, Linkedin, Sun, Moon, Globe, Menu, X, ChevronUp,
-  Mail, Phone, ArrowRight, ExternalLink, Plus
+  Mail, Phone, MessageCircle, ArrowRight, ExternalLink, Plus
 } from "lucide-react";
 import React from "react";
 import { Helmet } from "react-helmet-async";
@@ -149,14 +149,22 @@ export default function PortfolioPreview() {
                     <button className="hover:text-teal-500 transition text-sm font-medium flex items-center gap-1">
                       Contact <ChevronUp size={14} className="rotate-180 group-hover:rotate-0 transition" />
                     </button>
-                    <div className="absolute right-0 mt-2 w-64 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-200 z-50 overflow-hidden">
+                    <div className="absolute right-0 mt-2 w-[230px] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-xl opacity-0 group-hover:opacity-100 invisible group-hover:visible transition-all duration-200 z-50 overflow-hidden">
                       <a href="mailto:info@yemifatodu.online" className="flex items-center gap-3 px-4 py-3 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm transition">
-                        <Mail size={16} className="text-teal-500" />
-                        <span>info@yemifatodu.online</span>
+                        <Mail size={16} className="text-teal-500 shrink-0" />
+                        <span className="flex flex-col leading-tight"><span className="text-[11px] uppercase tracking-wide text-slate-500 dark:text-slate-400">Email</span><span className="font-medium whitespace-nowrap">info@yemifatodu.online</span></span>
+                      </a>
+                      <a href="https://wa.me/2347033736377" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 px-4 py-3 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm transition border-t border-slate-100 dark:border-slate-800">
+                        <MessageCircle size={16} className="text-teal-500 shrink-0" />
+                        <span className="flex flex-col leading-tight"><span className="text-[11px] uppercase tracking-wide text-slate-500 dark:text-slate-400">WhatsApp</span><span className="font-medium whitespace-nowrap">+234 703 373 6377</span></span>
+                      </a>
+                      <a href="tel:+19793645215" className="flex items-center gap-3 px-4 py-3 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm transition border-t border-slate-100 dark:border-slate-800">
+                        <Phone size={16} className="text-teal-500 shrink-0" />
+                        <span className="flex flex-col leading-tight"><span className="text-[11px] uppercase tracking-wide text-slate-500 dark:text-slate-400">Call (US)</span><span className="font-medium whitespace-nowrap">+1 979 364 5215</span></span>
                       </a>
                       <a href="tel:+2347033736377" className="flex items-center gap-3 px-4 py-3 hover:bg-slate-100 dark:hover:bg-slate-800 text-sm transition border-t border-slate-100 dark:border-slate-800">
-                        <Phone size={16} className="text-teal-500" />
-                        <span>+234 703 373 6377</span>
+                        <Phone size={16} className="text-teal-500 shrink-0" />
+                        <span className="flex flex-col leading-tight"><span className="text-[11px] uppercase tracking-wide text-slate-500 dark:text-slate-400">Call (Nigeria)</span><span className="font-medium whitespace-nowrap">+234 703 373 6377</span></span>
                       </a>
                     </div>
                   </div>
@@ -203,8 +211,14 @@ export default function PortfolioPreview() {
                     <a href="mailto:info@yemifatodu.online" className="text-sm hover:text-teal-500 transition flex items-center gap-2">
                       <Mail size={16} /> Email
                     </a>
+                    <a href="https://wa.me/2347033736377" target="_blank" rel="noopener noreferrer" className="text-sm hover:text-teal-500 transition flex items-center gap-2">
+                      <MessageCircle size={16} /> WhatsApp
+                    </a>
+                    <a href="tel:+19793645215" className="text-sm hover:text-teal-500 transition flex items-center gap-2">
+                      <Phone size={16} /> +1 979 364 5215 (US)
+                    </a>
                     <a href="tel:+2347033736377" className="text-sm hover:text-teal-500 transition flex items-center gap-2">
-                      <Phone size={16} /> Phone
+                      <Phone size={16} /> +234 703 373 6377 (Nigeria)
                     </a>
                   </div>
                 </motion.div>
